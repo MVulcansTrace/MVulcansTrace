@@ -34,11 +34,22 @@ Windows Firewall log analysis with behavioral detectors for port scans, beaconin
 
 C# · .NET 9 · WPF · 266 passing tests
 
+## Behind the demos
+
+### [VulcansTrace-Computer-Use](https://github.com/MVulcansTrace/VulcansTrace-Computer-Use): AI agents on real desktops, with guardrails
+
+<a href="https://github.com/MVulcansTrace/VulcansTrace-Computer-Use"><img src="https://raw.githubusercontent.com/MVulcansTrace/VulcansTrace-Computer-Use/main/media/safety-approval.gif" alt="VT-CU refuses an agent's destructive command and holds a risky click until a person approves it, once" width="100%"></a>
+
+An MCP server that lets an AI agent see, click and type in real desktop applications through their accessibility tree, and treats the agent as untrusted: destructive commands are refused before they reach the app, risky actions wait for a person's one-time approval, and every reply says whether the action verifiably landed. An AI agent drove the Linux Edition through it to record the demos above. What is still experimental is labelled as such.
+
+Python · MCP · AT-SPI · 10,607 tests
+
 ## What I work on
 
 - Threat detection and firewall-log investigation (Windows Firewall, iptables, nftables)
 - MITRE ATT&CK mapping and detection documentation
 - Incident response evidence handling: integrity-signed, reviewer-friendly exports
 - Security tools that are testable, explainable, and honest about their limits
+- AI agents that act on real desktops safely: guardrails, human approval, and verified outcomes
 
 Open to freelance work in threat detection, log analysis, and security tooling.
